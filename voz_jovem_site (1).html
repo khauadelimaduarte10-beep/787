@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voz Jovem — Edição Especial: Guerra na Ucrânia</title>
+  <style>
+    :root{
+      --blue:#2b6cb0; /* azul escuro */
+      --yellow:#ffd43b; /* amarelo suave */
+      --bg:#f7f7f7;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --max-width:1000px;
+    }
+    *{box-sizing:border-box}
+    body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#111}
+    .container{max-width:var(--max-width); margin:24px auto; padding:16px}
+
+    header{background:linear-gradient(90deg,var(--blue), #376fb0); color:white; padding:18px 0; border-radius:10px}
+    .header-inner{display:flex;align-items:center;gap:16px;max-width:var(--max-width);margin:0 auto;padding:0 16px}
+    .brand{font-weight:800;font-size:28px;letter-spacing:1px}
+    .subtitle{font-weight:600;color:#ffd; font-size:14px}
+
+    nav{margin-left:auto}
+    nav a{color:rgba(255,255,255,0.95); text-decoration:none; margin-left:14px; font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:16px;background:var(--card);padding:20px;border-radius:10px;margin-top:18px}
+    .hero .title{font-size:28px;font-weight:800;margin:0}
+    .hero .lead{color:var(--muted);margin-top:6px}
+    .badge{display:inline-block;padding:6px 10px;background:var(--yellow);border-radius:6px;font-weight:700;margin-top:8px}
+
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:14px;border-radius:10px}
+    h2{margin:0 0 8px 0}
+    .meta{color:var(--muted);font-size:13px}
+
+    article p{line-height:1.5;color:#222}
+    .article-list{display:flex;flex-direction:column;gap:12px}
+    .article-item{padding:10px;border-radius:8px;background:#fbfbfb;border:1px solid #eee}
+    .article-item h3{margin:0;font-size:16px}
+    .article-item p{margin:6px 0 0 0;color:var(--muted);font-size:14px}
+
+    .map{height:200px;background:linear-gradient(180deg,#e6eefc,#f6f8fb);display:flex;align-items:center;justify-content:center;border-radius:8px;color:var(--muted);font-weight:700}
+    .icons{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsivo */
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .header-inner{flex-direction:column;align-items:flex-start;gap:8px}
+      nav{margin-left:0}
+    }
+
+    /* pequenos estilos pra impressão */
+    @media print{
+      body{background:white}
+      header{background:#000;color:#fff}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <div class="brand">VOZ JOVEM</div>
+        <div class="subtitle">O jornal feito por estudantes para estudantes</div>
+      </div>
+      <nav>
+        <a href="#manchete">Manchete</a>
+        <a href="#artigos">Artigos</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="badge">Edição Especial</div>
+        <h1 class="title" id="manchete">Guerra na Ucrânia: o mundo em alerta</h1>
+        <p class="lead">Uma reportagem especial produzida por estudantes — notícias, explicações, impacto global e iniciativas de paz.</p>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+        <button onclick="window.print()" style="padding:10px 14px;border-radius:8px;border:0;background:var(--blue);color:white;font-weight:700;cursor:pointer">Imprimir / Exportar PDF</button>
+        <a href="#artigos" style="padding:10px 14px;border-radius:8px;background:transparent;border:2px solid var(--blue);text-decoration:none;color:var(--blue);font-weight:700">Ler Matérias</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div>
+        <section class="card">
+          <h2>Manchete</h2>
+          <div class="meta">Atualizado: hoje • Por Redação Voz Jovem</div>
+          <article style="margin-top:12px">
+            <p><strong>Resumo:</strong> Desde fevereiro de 2022, a Ucrânia enfrenta uma invasão russa que provocou milhares de mortes, milhões de deslocados e fortes repercussões econômicas e humanitárias no mundo. Nesta edição, explicamos as causas do conflito, seus impactos e como jovens estão reagindo.</p>
+
+            <h3 style="margin-top:12px">O que você precisa saber</h3>
+            <ul>
+              <li>Disputa territorial — foco nas regiões de Donetsk, Kharkiv e Crimeia;</li>
+              <li>Questões históricas, políticas e a aproximação da Ucrânia com a União Europeia e OTAN;</li>
+              <li>Crise humanitária: refugiados, infraestrutura destruída e respostas internacionais.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="artigos" class="card" style="margin-top:14px">
+          <h2>Artigos</h2>
+          <div class="article-list">
+            <div class="article-item">
+              <h3>Entenda o conflito: como começou</h3>
+              <p>Uma explicação simples para estudantes sobre as raízes históricas e políticas do conflito.</p>
+            </div>
+            <div class="article-item">
+              <h3>Impactos no mundo</h3>
+              <p>Como a guerra afeta preços de alimentos, energia e comércio global — e por que isso importa para nós.</p>
+            </div>
+            <div class="article-item">
+              <h3>A visão dos jovens</h3>
+              <p>Relatos de estudantes: campanhas solidárias, mobilizações e opiniões sobre a solução do conflito.</p>
+            </div>
+            <div class="article-item">
+              <h3>Histórias de esperança</h3>
+              <p>Projetos de acolhimento a refugiados e iniciativas artísticas pela paz.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Reportagem Especial</h2>
+          <p class="meta">Infográfico: mapa e pontos-chave</p>
+          <div class="map" aria-hidden="true">Mapa estilizado da Ucrânia • Kiev • Kharkiv • Donetsk</div>
+          <p style="margin-top:10px;color:var(--muted);font-size:14px">Use o mapa acima para localizar as áreas mais afetadas. Para um mapa interativo, acesse fontes confiáveis como a BBC, Reuters ou mapas oficiais de ajuda humanitária.</p>
+        </section>
+      </div>
+
+      <aside>
+        <section class="card">
+          <h2>Recursos Rápidos</h2>
+          <ul style="color:var(--muted);font-size:14px">
+            <li><strong>Como ajudar:</strong> doações a ONGs, campanhas locais de arrecadação.</li>
+            <li><strong>Fontes confiáveis:</strong> agências internacionais, jornais reconhecidos e ONGs.</li>
+            <li><strong>Glossário:</strong> refugiado, deslocado, corredores humanitários, cessar-fogo.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Galeria & Arte</h2>
+          <p class="meta">Desenhos, murais e fotos produzidos por estudantes.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px">
+            <div style="height:70px;background:#f1f5f9;border-radius:6px;display:flex;align-items:center;justify-content:center">Arte 1</div>
+            <div style="height:70px;background:#f1f5f9;border-radius:6px;display:flex;align-items:center;justify-content:center">Arte 2</div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px">
+          <h2>Contato</h2>
+          <p class="meta">Redação Voz Jovem</p>
+          <p style="margin-top:6px">E-mail: <a href="mailto:redacao@vozjovem.edu">redacao@vozjovem.edu</a></p>
+          <p style="margin-top:6px">Telefone (escola): (00) 0000-0000</p>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <p>Voz Jovem — Projeto escolar. Conteúdo informativo produzido por estudantes. Se for usar imagens ou relatos reais, sempre verifique fontes e respeite a privacidade de pessoas envolvidas.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Pequenos scripts para interação simples
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click',(e)=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
